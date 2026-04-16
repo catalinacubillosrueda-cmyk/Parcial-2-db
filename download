@@ -1,0 +1,11 @@
+db_academico_host=localhost
+db_academico_user=root
+db_academico_password=root
+db_academico_name=db_academico
+
+db_repositorio_host=localhost
+db_repositorio_user=root
+db_repositorio_password=root
+db_repositorio_name=db_repositorio
+
+port=3000
